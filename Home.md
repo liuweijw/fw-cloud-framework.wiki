@@ -8,4 +8,8 @@
 * 采用分布式模式，部署方便，易于扩展
 * 支付统一下单服务接入（目前只支持微信、后续扩展支付宝等渠道）
 * 微信公众号服务接入
-* 前端基于element ui 、Vue全家桶主流，实现前后端分离
+* 前端基于element ui 、Vue全家桶主流，实现前后端分离（前端开发人员可以http://47.106.144.24:1003 在线API服务）
+
+## 前端访问
+* Vue2-Admin 分支master [在线访问](http://47.106.144.24/mall/index.html)
+* Vue2-Admin 分支master-avue [在线访问](http://47.106.144.24/vue/index.html)
