@@ -11,4 +11,4 @@
 * 前端基于element ui 、Vue全家桶主流，实现前后端分离（前端开发人员可以http://47.106.144.24:1003 在线API服务）
 
 ## 前端访问
-* Vue2-Admin 分支master [在线访问](http://47.106.144.24/mall/index.html)
+* Vue2-Admin [在线访问](http://47.106.144.24/mall/index.html)
