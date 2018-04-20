@@ -12,4 +12,3 @@
 
 ## 前端访问
 * Vue2-Admin 分支master [在线访问](http://47.106.144.24/mall/index.html)
-* Vue2-Admin 分支master-avue [在线访问](http://47.106.144.24/vue/index.html)
